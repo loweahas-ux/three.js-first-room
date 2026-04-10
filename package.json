@@ -1,0 +1,12 @@
+{
+  "name": "threejs-practice",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Simple three.js practice project",
+  "scripts": {
+    "start": "python3 -m http.server 5500",
+    "open": "open http://127.0.0.1:5500"
+  },
+  "keywords": ["three.js", "webgl", "3d"],
+  "author": ""
+}

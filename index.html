@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>three.js Practice</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: #111;
+        color: #fff;
+        font-family: system-ui, sans-serif;
+      }
+      #info {
+        position: absolute;
+        top: 12px;
+        left: 12px;
+        z-index: 1;
+        padding: 10px 14px;
+        background: rgba(0, 0, 0, 0.55);
+        border-radius: 12px;
+        font-size: 14px;
+      }
+      canvas {
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="info">three.js 연습: 열린 정육면체 방 (정면 시점, 내부 조명)</div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
